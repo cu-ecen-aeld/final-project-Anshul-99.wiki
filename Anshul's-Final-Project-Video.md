@@ -7,7 +7,7 @@ This page provides an overview of Anshul's contribution to the AESD Final Projec
 The video demonstrates:
 * The project hardware setup.
 * Overall project working.
-* Functions provided by the GUI interface.
+* Functions provided by the GUI interface and the data collected by the sensors.
 * Challenges faced.
 * Lessons learned.
 * Anshul's contributions in the project.
